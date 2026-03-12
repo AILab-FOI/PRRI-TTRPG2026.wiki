@@ -3,7 +3,7 @@
 ## 1. Opće informacije
 
 - **Naziv tima:** G2P4  
-- **Platforma:**  
+- **Platforma:** Windows, Linux 
 - **Žanr:**  Tabletop Role-Playing Game
 - **Tema:**  Dungeons and Dragons Game Master AI assistant
 - **Datum početka projekta:** 02.03.2026.  
