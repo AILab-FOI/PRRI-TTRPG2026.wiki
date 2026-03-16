@@ -29,7 +29,7 @@ Razviti igru prema zadanim specifikacijama u roku od 10 tjedana.
 
 ## 3. Gantogram
 
-*(Umetnite gantogram s vremenskim planom aktivnosti po tjednima.)*
+<img width="1786" height="760" alt="image (5)" src="https://github.com/user-attachments/assets/f19ddedf-9949-496d-bd6c-cc8abba988bd" />
 
 ---
 
