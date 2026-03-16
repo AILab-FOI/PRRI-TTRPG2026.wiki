@@ -63,10 +63,10 @@ Razviti igru prema zadanim specifikacijama u roku od 10 tjedana.
 | Ime i prezime | Uloga | Odgovornosti |
 |-------------|-------|-------------|
 | David Trstenjak | Voditelj projekta | Koordinacija tima, praćenje napretka, komunikacija, izvještavanje |
-|  | Programer | Razvoj mehanika igre, implementacija koda |
-|  | Dizajner | Kreiranje vizualnog identiteta igre, UI/UX dizajn, dizajniranje web stranice igre i promotivnih materijala |
-|  | Zvuk i glazba | Implementacija zvučnih efekata i glazbe |
-|  | Tester | Testiranje igre, izvještavanje o bugovima |
+| Toni Babić, Patrik Jambrović, Sven Rešetar, David Trstenjak | Programer | Razvoj mehanika igre, implementacija koda |
+| Ivan Nizek, Luka Šegović, Luka Vidak | Dizajner | Kreiranje vizualnog identiteta igre, UI/UX dizajn, dizajniranje web stranice igre i promotivnih materijala |
+| Luka Šegović, Ivan Nizek | Zvuk i glazba | Implementacija zvučnih efekata i glazbe |
+| Toni Babić, Patrik Jambrović, Sven Rešetar, Luka Vidak | Tester | Testiranje igre, izvještavanje o bugovima |
 
 ---
 
