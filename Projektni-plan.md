@@ -28,9 +28,9 @@ Razviti igru prema zadanim specifikacijama u roku od 10 tjedana.
 ---
 
 ## 3. Gantogram
-<img width="1175" height="500" alt="gantogram" src="https://github.com/user-attachments/assets/4e678e61-aa39-43f0-8830-a57b3a17f289.png" />
+<img width="1175" height="500" alt="gantogram" src="https://github.com/user-attachments/assets/4e678e61-aa39-43f0-8830-a57b3a17f289" />
 
-![image](https://github.com/user-attachments/assets/4e678e61-aa39-43f0-8830-a57b3a17f289.png)
+![image](https://github.com/user-attachments/assets/4e678e61-aa39-43f0-8830-a57b3a17f289)
 
 ---
 
