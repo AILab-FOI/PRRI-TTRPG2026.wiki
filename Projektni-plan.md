@@ -38,20 +38,20 @@ Razviti igru prema zadanim specifikacijama u roku od 10 tjedana.
 
 | Tjedan (od početka nastave) | Aktivnost | Opis |
 |-----------|-----------|--------|
-| 2 | Planiranje i istraživanje | Definiranje koncepta igre, raspodjela uloga, tehnička analiza |
-| 3 | Izrada GDD-a | Pisanje Game Design Documenta s ključnim detaljima |
-| 3-5 | Razvoj prototipa | Implementacija osnovnih mehanika i testiranje ideja |
-| 6-8 | Glavna implementacija | Razrada igrivosti, grafike, zvuka i dodatnih mehanika |
-| 9 | Testiranje i ispravljanje pogrešaka | Interno testiranje i optimizacija igre |
+| 2 | Planiranje i istraživanje | Definiranje koncepta asistenta, raspodjela uloga, tehnička analiza |
+| 3 | Izrada GDD-a | Pisanje Game Design Document-a s ključnim detaljima |
+| 3-5 | Razvoj prototipa | Implementacija osnovnih zahtjeva i testiranje ideja |
+| 6-8 | Glavna implementacija | Razrada funkcionalnosti, grafike, zvuka i dodatnih mehanika |
+| 9 | Testiranje i ispravljanje pogrešaka | Interno testiranje i optimizacija asistenta |
 | 10 | Dokumentacija i priprema za objavu | Dovršavanje GitHub repozitorija, itch.io stranice i tehničke dokumentacije |
 | 11 | Završno testiranje | Finalno testiranje, priprema prezentacije |
-| 12 | Prezentacija projekta | Predstavljanje igre i rezultata rada |
+| 12 | Prezentacija projekta | Predstavljanje alata (asistenta) i rezultata rada |
 
 ---
 
 ## 5. Izlazi projekta
 
-- **Igra:** Potpuno funkcionalna verzija igre spremna za igranje  
+- **DM Asistent:** Potpuno funkcionalna verzija asistenta koji je spreman za korištenje
 - **GitHub repozitorij:** [GitHub Repo](https://github.com/AILab-FOI/PRRI-TTRPG2026)
 - **Stranica za objavu igre:** Poveznica na itch.io  
 - **Prezentacija:** Završno izlaganje o procesu razvoja i rezultatu projekta  
@@ -64,10 +64,10 @@ Razviti igru prema zadanim specifikacijama u roku od 10 tjedana.
 | Ime i prezime | Uloga | Odgovornosti |
 |-------------|-------|-------------|
 | David Trstenjak | Voditelj projekta | Koordinacija tima, praćenje napretka, komunikacija, izvještavanje |
-| Toni Babić, Patrik Jambrović, Sven Rešetar, David Trstenjak | Programer | Razvoj mehanika igre, implementacija koda |
-| Ivan Nizek, Luka Šegović, Luka Vidak | Dizajner | Kreiranje vizualnog identiteta igre, UI/UX dizajn, dizajniranje promotivnih materijala |
+| Toni Babić, Patrik Jambrović, Sven Rešetar, David Trstenjak | Programer | Razvoj mehanika asistenta, implementacija koda |
+| Ivan Nizek, Luka Šegović, Luka Vidak | Dizajner | Kreiranje vizualnog identiteta asistenta, UI/UX dizajn, dizajniranje promotivnih materijala |
 | Luka Šegović, Ivan Nizek | Zvuk i glazba | Implementacija zvučnih efekata i glazbe |
-| Toni Babić, Patrik Jambrović, Sven Rešetar, Luka Vidak | Tester | Testiranje igre, izvještavanje o bugovima |
+| Toni Babić, Patrik Jambrović, Sven Rešetar, Luka Vidak | Tester | Testiranje asistenta, izvještavanje o bugovima |
 
 ---
 
