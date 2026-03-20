@@ -65,7 +65,7 @@ Razviti igru prema zadanim specifikacijama u roku od 10 tjedana.
 |-------------|-------|-------------|
 | David Trstenjak | Voditelj projekta | Koordinacija tima, praćenje napretka, komunikacija, izvještavanje |
 | Toni Babić, Patrik Jambrović, Sven Rešetar, David Trstenjak | Programer | Razvoj mehanika igre, implementacija koda |
-| Ivan Nizek, Luka Šegović, Luka Vidak | Dizajner | Kreiranje vizualnog identiteta igre, UI/UX dizajn, dizajniranje web stranice igre i promotivnih materijala |
+| Ivan Nizek, Luka Šegović, Luka Vidak | Dizajner | Kreiranje vizualnog identiteta igre, UI/UX dizajn, dizajniranje promotivnih materijala |
 | Luka Šegović, Ivan Nizek | Zvuk i glazba | Implementacija zvučnih efekata i glazbe |
 | Toni Babić, Patrik Jambrović, Sven Rešetar, Luka Vidak | Tester | Testiranje igre, izvještavanje o bugovima |
 
@@ -80,7 +80,5 @@ Razviti igru prema zadanim specifikacijama u roku od 10 tjedana.
 | Nedostatak resursa | Niska | Visok | Osiguranje potrebnih alata i materijala unaprijed |
 | Nedostatak vremena zbog fakultetskih obaveza | Visoka | Visok | Planiranje unaprijed i podjela zadataka |
 | Problemi s verzioniranjem koda | Srednja | Visok | Korištenje GitHub repozitorija i rada u granama |
-| Neusklađenost mehanika igre | Srednja | Srednji | Često testiranje tijekom razvoja |
-| Prevelik opseg igre | Srednja | Visok | Fokus na osnovne funkcionalnosti |
 | Problemi s grafikom ili assetima | Srednja | Srednji | Korištenje besplatnih asseta ili jednostavnog dizajna |
 | Bugovi pred završetak projekta | Visoka | Srednji | Ostaviti dovoljno vremena za testiranje |
