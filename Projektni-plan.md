@@ -38,10 +38,10 @@ Razviti asistenta za igru DnD prema zadanim specifikacijama u roku od 10 tjedana
 | Tjedan (od početka nastave) | Aktivnost | Opis |
 |-----------|-----------|--------|
 | 2 | Planiranje i istraživanje | Definiranje koncepta asistenta, raspodjela uloga, tehnička analiza |
-| 3 | Izrada GDD-a | Pisanje Game Design Document-a s ključnim detaljima |
+| 3-10 | Izrada GDD-a | Pisanje Game Design Document-a s ključnim detaljima |
 | 3-5 | Razvoj prototipa | Implementacija osnovnih zahtjeva i testiranje ideja |
-| 6-8 | Glavna implementacija | Razrada funkcionalnosti, grafike, zvuka i dodatnih mehanika |
-| 9 | Testiranje i ispravljanje pogrešaka | Interno testiranje i optimizacija asistenta |
+| 6-10 | Glavna implementacija | Razrada funkcionalnosti, grafike, zvuka i dodatnih mehanika |
+| 4-10 | Testiranje i ispravljanje pogrešaka | Interno testiranje i optimizacija asistenta |
 | 10 | Dokumentacija i priprema za objavu | Dovršavanje GitHub repozitorija, itch.io stranice i tehničke dokumentacije |
 | 11 | Završno testiranje | Finalno testiranje, priprema prezentacije |
 | 12 | Prezentacija projekta | Predstavljanje alata (asistenta) i rezultata rada |
@@ -64,7 +64,7 @@ Razviti asistenta za igru DnD prema zadanim specifikacijama u roku od 10 tjedana
 |-------------|-------|-------------|
 | David Trstenjak | Voditelj projekta | Koordinacija tima, praćenje napretka, komunikacija, izvještavanje |
 | Toni Babić, Patrik Jambrović, Sven Rešetar, David Trstenjak | Programer | Razvoj mehanika asistenta, implementacija koda |
-| Ivan Nizek, Luka Šegović, Luka Vidak | Dizajner | Kreiranje vizualnog identiteta asistenta, UI/UX dizajn, dizajniranje promotivnih materijala |
+| Ivan Nizek, Luka Šegović, Luka Vidak | Dizajner | Kreiranje vizualnog identiteta asistenta, UI/UX dizajn, dizajniranje web stranice asistenta i promotivnih materijala |
 | Luka Šegović, Ivan Nizek | Zvuk i glazba | Implementacija zvučnih efekata i glazbe |
 | Toni Babić, Patrik Jambrović, Sven Rešetar, Luka Vidak | Tester | Testiranje asistenta, izvještavanje o bugovima |
 
