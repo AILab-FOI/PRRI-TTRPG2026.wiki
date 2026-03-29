@@ -14,14 +14,14 @@
 ## 2. Ciljevi projekta
 
 **Glavni cilj:**  
-Razviti igru prema zadanim specifikacijama u roku od 10 tjedana.
+Razviti asistenta za igru DnD prema zadanim specifikacijama u roku od 10 tjedana.
 
 **Specifični ciljevi:**
 
-- Razviti funkcionalnu i stabilnu verziju igre  
-- Implementirati sve ključne mehanike igre  
+- Razviti funkcionalnu i stabilnu verziju asistenta
+- Implementirati sve ključne mehanike asistenta
 - Osigurati kvalitetan dizajn i korisničko iskustvo  
-- Pripremiti i objaviti igru na platformi itch.io  
+- Pripremiti i objaviti asistenta na platformi itch.io  
 - Dokumentirati razvoj u GitHub repozitoriju  
 - Izraditi završnu prezentaciju projekta  
 
@@ -29,8 +29,7 @@ Razviti igru prema zadanim specifikacijama u roku od 10 tjedana.
 
 ## 3. Gantogram
 
-
-![image](https://github.com/user-attachments/assets/fd4b74ed-90a9-4254-baab-67eda9c9a1cf)
+![image](https://github.com/user-attachments/assets/fc62c775-c2c5-4ed0-81da-a32175666159)
 
 ---
 
