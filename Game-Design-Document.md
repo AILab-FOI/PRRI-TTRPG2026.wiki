@@ -17,8 +17,11 @@
 
 ### Koncept aplikacije
 Asistent predstavlja sustav podrške za vođenje TTRPG (tabletop role-playing game) igara, namijenjen prvenstveno majstoru igre (Game Masteru). Cilj sustava je olakšati upravljanje igrom kroz integrirano grafičko sučelje koje omogućuje prikaz i kontrolu svih ključnih elemenata igre u stvarnom vremenu.
+
 Sustav omogućuje vizualizaciju scena i prikaz likova (igrača, NPC-ova i protivnika) na jednom ili više zaslona, čime se poboljšava preglednost i imerzija tijekom igranja. Uz to, majstor igre može upravljati zvučnim efektima i pozadinskom glazbom kako bi dodatno obogatio atmosferu fantasy svijeta.
+
 Posebna značajka sustava je integracija s velikim jezičnim modelom (LLM), koji pomaže u generiranju sadržaja poput imena likova, narativnih opisa, dijaloga te nasumičnih događaja i zadataka. Time se smanjuje priprema igre i omogućuje dinamičnije vođenje sesija.
+
 Cjelokupni sustav dizajniran je u fantasy stilu te je kompatibilan s operacijskim sustavima poput Debiana, Ubuntua i Windowsa.
 
 
@@ -31,7 +34,9 @@ TODO
 
 **Primarna publika:**
 Ovaj asistent namijenjen je prvenstveno majstorima igre (Game Masterima) koji vode TTRPG kampanje i žele unaprijediti organizaciju i prezentaciju svojih sesija. Posebno je koristan za one koji vode igre poput Dungeons & Dragons ili sličnih sustava, gdje je potrebno upravljati velikim brojem informacija, likova i događaja.
+
 Sekundarna ciljana publika uključuje i same igrače, koji indirektno profitiraju kroz bogatije i imerzivnije iskustvo igre zahvaljujući vizualnim prikazima, zvučnim efektima i dinamički generiranom sadržaju.
+
 Sustav je prilagođen kako početnicima koji tek ulaze u svijet TTRPG-a i trebaju pomoć u vođenju igre, tako i iskusnim majstorima igre koji žele ubrzati pripremu i povećati kvalitetu narativa i interakcije tijekom sesija.
 
 
@@ -120,6 +125,7 @@ TODO
 
 ### Strategija monetizacije
 Aplikacija će biti potpuno besplatna za korištenje kako bi bila dostupna što širem krugu korisnika, posebice zajednici TTRPG igrača i majstora igre. Cilj je potaknuti rast i prihvaćanje sustava bez financijskih prepreka.
+
 Kao oblik podrške daljnjem razvoju, korisnicima će biti omogućeno dobrovoljno doniranje putem platformi kao što su PayPal i kriptovalute. Ovakav pristup omogućuje zajednici da podrži projekt prema vlastitim mogućnostima, bez obveznih troškova korištenja.
 
 ---
