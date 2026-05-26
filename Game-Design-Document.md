@@ -103,9 +103,11 @@ TODO
 ---
 
 ## 4. Zvuk i glazba
+Audio komponenta sustava važna je za stvaranje boljeg doživljaja tijekom TTRPG sesija uživo. U aplikaciji je zvuk podijeljen na ugrađene ambijentalne i funkcionalne efekte, dok modularni sustav korisnicima omogućuje da sami prilagode audio okruženje prema potrebama svoje kampanje.
 
 ### Zvučni efekti
-TODO
+U aplikaciji se koriste dvije vrste zvučnih efekata (SFX): funkcionalni, koji služe kao povratna informacija sučelja, i narativni, koji pojačavaju doživljaj igre. Sustav trenutno sadrži dva ključna ugrađena zvučna efekta:
+
 
 ### Glazba
 TODO
