@@ -110,7 +110,9 @@ U aplikaciji se koriste dvije vrste zvučnih efekata (SFX): funkcionalni, koji s
 
 
 ### Glazba
-TODO
+Asistent dolazi s dvije unaprijed ugrađene pozadinske glazbe koje korisnika odmah nakon pokretanja uvode u avanturističku atmosferu D&D svijeta. Sustav glazbe osmišljen je tako da korisnicima pruži potpunu slobodu prilagodbe vlastitog iskustva igranja.
+
+Korisnicima je omogućeno dodavanje vlastite pozadinske glazbe jednostavnim prijenosom željene audio datoteke unutar asistenta. Na taj način svaki Dungeon Master može prilagoditi atmosferu svojih kampanja i avantura prema vlastitim željama te stvoriti još zanimljivije i imerzivnije iskustvo za igrače.
 
 ---
 
