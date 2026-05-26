@@ -92,7 +92,44 @@ TODO
 ## 3. Vizuali
 
 ### Vizualni stil
-TODO
+Vizualni identitet aplikacije temelji se na tamnoj fantasy estetici inspiriranoj gotičkim i srednjovjekovnim motivima. Cilj je prenijeti atmosferu stolnih RPG igara direktno u sučelje, čineći samu aplikaciju dijelom iskustva, a ne pukim alatom.
+
+**Paleta boja**
+
+| Uloga | Boja | Opis |
+|---|---|---|
+| **Primarna pozadina** | #1a1a1a - #2e2e2e | Tamno siva / ugljičasto crna |
+| **Naglasna boja** | #8E0606 | Tamnocrvena (krv) |
+| **Tekst-naslov** | #8E0606 | Crvena s obrubom |
+| **Tekst-tijelo** | FFFFFF | bijela |
+| **Dekoracija** | slika - #D4AF37 | prigušeno zlatno |
+| **Interaktivni elementi** | #8E0606 | Crvena s obrubom |
+
+Paleta je konzistentno mračna i prizemljena – nema jarkih neonskih boja ni čistih bijelih površina. Svaki ekran održava isti emocionalni ton: opasnost, misterij, avantura.
+
+**Tipografija**
+Korišten je Small Caps stil (verzalice smanjene na veličinu malih slova) za naslove i oznake, što daje drevni, epigrafski dojam karakterističan za fantasy žanr. Primjeri fontova koji su korišteni ili su ekvivalentni korištenima:
+- Naslovi i sekcije: Almendra SC
+- Tijelo teksta i opcije: Baskervville SC
+- Gumbi (Create, Custom, Save, Play): Baskervville SC
+
+Tipografija je konzistentna kroz sve ekrane i doprinosi uranjanju u fantasy atmosferu.
+
+**Teksture i pozadine**
+
+Sve pozadine su plošno crne ili tamne, ali s metalnom / kovanom teksturom (primjer: dijamantni pleh efekt na ekranu za kreiranje lika), ili maglovitim / dimnim efektima (primjer: zmajevi u magli na glavnom ekranu). Teksture se nikada ne koriste na interaktivnim elementima, zadržane su isključivo za dekorativne površine i pozadine.
+
+**Dekorativni elementi i okviri**
+
+Okviri sučelja koriste gotičke ukrasne bordere – spiralne virovite motive u uglovima (osobito vidljivo na ekranu s dvorcem i na proba ekranu). Ovi borderi su Preuzeti s Pinteresta i prilagođeni u Figmi, integrirani kao slojevi iznad pozadinskih slika te konzistentni kroz sve ekrane koji koriste "premium" prikaz.
+
+Borderi vizualno odvajaju sučelje od pukog softvera i daju dojam fizičkog predmeta – knjige, pergamenta ili okvirne ploče.
+
+**Interaktivni elementi**
+
+- Radio gumbi za odabir (Race, Class, Background) koriste zlatne kugle kao indikatore – selektirano stanje prikazuje crvenu/narančastu kuglu
+- Tekstualni okviri (description polje) su gotovo prozirni s tamno sivim rubom, bez jarkih boja
+- Akcijski gumbi (Create, Custom, Save, Play) imaju crvenu pozadinu s karakternim fontom i debelim obrubom
 
 ### Dizajn likova
 TODO
