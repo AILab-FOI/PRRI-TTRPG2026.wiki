@@ -78,15 +78,26 @@ TODO
 ## 5. Tehnički opis
 
 ### Stroj igre
-TODO
+**Ren'Py** (verzija 8.x) — open-source stroj igre za vizualne novele temeljen na Pythonu. Ren'Py koristi vlastiti skriptni jezik za scenarije i dijaloge, uz mogućnost Python koda za naprednu logiku, mini-igre i custom sustave. Idealan za vizualne novele, narativne igre i avanture tipa point-and-click.
 
 ### Platforme
-TODO
+- **Windows** (7 SP1, 8, 10, 11) — 32-bit i 64-bit
+- **Linux** — Ubuntu 20.04 LTS i noviji, Debian 11 i noviji, te ostale distribucije bazirane na njima
+- Ren'Py automatski generira buildove za sve navedene platforme iz istog izvornog koda
 
 ### Sustavski zahtjevi
-TODO
-
----
+| Komponenta | Windows | Linux (Debian/Ubuntu) |
+|---|---|---|
+| **OS** | Windows 10/11 (64-bit) | Ubuntu 20.04 / Debian 11 ili noviji (64-bit) |
+| **Procesor** | Dual-core 1.8 GHz (Intel/AMD) | Dual-core 1.8 GHz (x86_64) |
+| **RAM** | 4 GB | 4 GB |
+| **Grafička kartica** | OpenGL 2.0 kompatibilna, 512 MB VRAM | OpenGL 2.0 kompatibilna, 512 MB VRAM |
+| **Prostor na disku** | ~3 GB (uključuje Ren'Py 8.3.7 SDK i asset-e) | ~3 GB |
+| **Rezolucija** | 1300×800 min | 1300×800 min |
+| **Zvuk** | Bilo koja kartica kompatibilna s OS-om (potrebna za pygame) | ALSA/PulseAudio (potrebna za pygame) |
+| **Python** | Python 3.10+ s paketima: `tkinter`, `pygame`, `Pillow`, `openai` | Python 3.10+ s paketima: `tkinter`, `pygame`, `Pillow`, `openai` |
+| **Internet** | Potreban za AI funkcionalnosti (OpenAI API) | Potreban za AI funkcionalnosti (OpenAI API) |
+| **Dodatno** | OpenAI API ključ | OpenAI API ključ; `libgl1`, `libopenal1`, `python3-tk` paketi |
 
 ## 6. Plan razvoja
 
