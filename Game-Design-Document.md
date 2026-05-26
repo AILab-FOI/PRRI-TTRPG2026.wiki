@@ -118,7 +118,7 @@ TODO
 **Ren'Py** (verzija 8.x) — open-source stroj igre za vizualne novele temeljen na Pythonu. Ren'Py koristi vlastiti skriptni jezik za scenarije i dijaloge, uz mogućnost Python koda za naprednu logiku, mini-igre i custom sustave. Idealan za vizualne novele, narativne igre i avanture tipa point-and-click.
 
 ### Platforme
-- **Windows** (7 SP1, 8, 10, 11) — 32-bit i 64-bit
+- **Windows** (7, 8, 10, 11) — 32-bit i 64-bit
 - **Linux** — Ubuntu 20.04 LTS i noviji, Debian 11 i noviji, te ostale distribucije bazirane na njima
 - Ren'Py automatski generira buildove za sve navedene platforme iz istog izvornog koda
 
