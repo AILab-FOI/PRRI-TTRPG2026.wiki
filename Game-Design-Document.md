@@ -108,6 +108,7 @@ Vizualni identitet aplikacije temelji se na tamnoj fantasy estetici inspiriranoj
 Paleta je konzistentno mračna i prizemljena – nema jarkih neonskih boja ni čistih bijelih površina. Svaki ekran održava isti emocionalni ton: opasnost, misterij, avantura.
 
 **Tipografija**
+
 Korišten je Small Caps stil (verzalice smanjene na veličinu malih slova) za naslove i oznake, što daje drevni, epigrafski dojam karakterističan za fantasy žanr. Primjeri fontova koji su korišteni ili su ekvivalentni korištenima:
 - Naslovi i sekcije: Almendra SC
 - Tijelo teksta i opcije: Baskervville SC
@@ -132,7 +133,33 @@ Borderi vizualno odvajaju sučelje od pukog softvera i daju dojam fizičkog pred
 - Akcijski gumbi (Create, Custom, Save, Play) imaju crvenu pozadinu s karakternim fontom i debelim obrubom
 
 ### Dizajn likova
-TODO
+
+Likovi u aplikaciji nisu vizualno prikazani kao gotove ilustracije već kao odabiri kroz sučelje za kreiranje lika. Vizualni prostor rezerviran za prikaz lika (desna strana ekrana za kreiranje) namijenjen je prikazu generiranih ili odabranih portreta.
+
+**Rasne kategorije (Race)**
+
+Dostupne rase odražavaju standardni D&D fantasy kanon i prikazane su kao radio-odabiri: Human, Elf, Dwarf, Halfling, Tiefling, Gnome.
+
+Svaka rasa implicitno nosi vizualni identitet koji se može prikazati kroz portrete generirane AI-jem ili ručno odabrane slike.
+
+**Klasifikacija klasa (Class)**
+
+| Skupina | Klase | Vizualni karakter |
+|---|---|---|
+| **Martial** | Barbarian, Rogue, Monk | Tjelesni, ratnici, borci prsa o prsa |
+| **Divine** | Cleric, Paladin, Druid | Sveto svjetlo, priroda, zaštita |
+| **Arcane** | Wizard, Sorcerer, Warlock | Mistično, tamno, moćno |
+| **Hybrid** | Bard, Ranger, Artificer | Kombinacija stilova |
+
+Grupacija nije samo mehanička, svaka skupina sugerira vizualni stil koji se može koristiti pri generiranju portreta ili scene.
+
+**Pozadina i povijest lika**
+
+Dostupnih 11 pozadina (Acolyte, Criminal, Folk Hero, Noble, Sage, Soldier, Outlander, Charlatan, Entertainer, Artisan, Hermit) svaka nosi svoju vizualnu narativnu težinu. Uz odabranu pozadinu, prikazan je vizualni prostor za ilustraciju koja dočarava tu pozadinu. Također omogućeno korisniku odnosno GM da odabere te ubaci vlastitu pozadinu po želji.
+
+Na ekranu za kreiranje lika, desna strana je rezervirana za tamni pravokutni okvir koji prikazuje sliku lika (trenutno prikazano zmaj ili tamnina kao placeholder). U finalnoj verziji, ovaj prostor prikazuje:
+- Portret generiran putem AI-ja na temelju odabrane rase, klase i pozadine
+- Ili ručno odabranu sliku
 
 ### Dizajn okružja
 TODO
