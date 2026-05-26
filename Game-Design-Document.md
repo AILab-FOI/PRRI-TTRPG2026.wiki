@@ -195,6 +195,7 @@ U aplikaciji se koriste dvije vrste zvučnih efekata (SFX): funkcionalni, koji s
 
 - Efekt interakcije sa sučeljem - Aktivira se prilikom klika na bilo koji gumb izuzev gumba "Play". Ovaj zvučni efekt pruža jasnu audio povratnu informaciju Dungeon Masteru da je akcija koju je napravio uspješno izvršena. 
 
+Kako bi se omogućila maksimalna prilagodba atmosfere pojedinoj kampanji, aplikacija ne ograničava korisnika samo na ugrađene zvukove. Sustav koristi otovoreni princip modularnosti koji Dungeon Masteru omogućuje uvoz vlastitih audio zapisa (mp3, oog, wav) u određenu mapu unutar aplikacije, bez potrebe za složenim sučeljem za prijenos datoteka. Ti zvukovi se zatim automatski učitavaju unutar sučelja te se mogu reproducirati jednim klikom tijekom sesije.
 
 ### Glazba
 Asistent dolazi s dvije unaprijed ugrađene pozadinske glazbe koje korisnika odmah nakon pokretanja uvode u avanturističku atmosferu D&D svijeta. Sustav glazbe osmišljen je tako da korisnicima pruži potpunu slobodu prilagodbe vlastitog iskustva igranja.
