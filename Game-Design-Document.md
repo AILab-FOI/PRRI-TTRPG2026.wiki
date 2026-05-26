@@ -214,9 +214,11 @@ U aplikaciji se koriste dvije vrste zvučnih efekata (SFX): funkcionalni, koji s
 Kako bi se omogućila maksimalna prilagodba atmosfere pojedinoj kampanji, aplikacija ne ograničava korisnika samo na ugrađene zvukove. Sustav koristi otovoreni princip modularnosti koji Dungeon Masteru omogućuje uvoz vlastitih audio zapisa (mp3, oog, wav) u određenu mapu unutar aplikacije, bez potrebe za složenim sučeljem za prijenos datoteka. Ti zvukovi se zatim automatski učitavaju unutar sučelja te se mogu reproducirati jednim klikom tijekom sesije.
 
 ### Glazba
-Asistent dolazi s dvije unaprijed ugrađene pozadinske glazbe koje korisnika odmah nakon pokretanja uvode u avanturističku atmosferu D&D svijeta. Sustav glazbe osmišljen je tako da korisnicima pruži potpunu slobodu prilagodbe vlastitog iskustva igranja.
+Asistent dolazi s dvije unaprijed ugrađene fantasy pozadinske skladbe koje se izmjenjuju i reproduciraju u petlji na početnom zaslonu, stvarajući avanturističku atmosferu inspiriranu D&D svijetom tijekom okupljanja igrača i pripreme za igru.
 
-Korisnicima je omogućeno dodavanje vlastite pozadinske glazbe jednostavnim prijenosom željene audio datoteke unutar asistenta. Na taj način svaki Dungeon Master može prilagoditi atmosferu svojih kampanja i avantura prema vlastitim željama te stvoriti još zanimljivije i imerzivnije iskustvo za igrače.
+Kada sesija započne i majstor igre preuzme kontrolu nad pločom, glazba početnog zaslona automatski se zaustavlja kako bi se izbjeglo preklapanje zvukova te ostavio prostor za tišinu, ambijentalne efekte ili vanjske playliste koje grupa preferira.
+
+Sustav glazbe osmišljen je tako da korisnicima pruži potpunu slobodu prilagodbe vlastitog iskustva igranja. Korisnici mogu jednostavno dodati vlastitu pozadinsku glazbu prijenosom željene audio datoteke unutar asistenta, čime svaki Dungeon Master može prilagoditi atmosferu svojih kampanja i avantura prema vlastitim željama te stvoriti još zanimljivije i imerzivnije iskustvo za igrače.
 
 ---
 
