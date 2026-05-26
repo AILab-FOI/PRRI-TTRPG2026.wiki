@@ -171,8 +171,11 @@ TODO
 ## 7. Marketing i monetizacija
 
 ### Marketinška strategija
-TODO
+Za potrebe marketinga i promocije D&D DM asistenta izrađen je upečatljiv vizualni identitet koji uključuje moderno korisničko sučelje i promotivne materijale inspirirane fantasy atmosferom igre. Cilj je bio stvoriti prepoznatljiv izgled koji će odmah privući pažnju potencijalnih korisnika.
 
+Promotivni materijali obuhvaćaju fotografije, bannere, ikone i logotipe koji se koriste prilikom dijeljenja projekta na društvenim mrežama i drugim platformama. Uz to, na YouTubeu je objavljen promotivni video koji prikazuje mogućnosti asistenta, način korištenja i primjenu tijekom vođenja D&D kampanja.
+
+Sam asistent osmišljen je tako da kroz svoj vizualni stil i promotivne sadržaje korisnike zainteresira i usmjeri prema itch.io stranici na kojoj ga mogu preuzeti i saznati više o projektu.
 ### Strategija monetizacije
 Aplikacija će biti potpuno besplatna za korištenje kako bi bila dostupna što širem krugu korisnika, posebice zajednici TTRPG igrača i majstora igre. Cilj je potaknuti rast i prihvaćanje sustava bez financijskih prepreka.
 
