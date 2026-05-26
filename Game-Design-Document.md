@@ -91,52 +91,52 @@ TODO
 
 ## 3. Vizuali
 
-### Vizualni stil
+### 3.1. Vizualni stil
 Vizualni identitet aplikacije temelji se na tamnoj fantasy estetici inspiriranoj gotičkim i srednjovjekovnim motivima. Cilj je prenijeti atmosferu stolnih RPG igara direktno u sučelje, čineći samu aplikaciju dijelom iskustva, a ne pukim alatom.
 
-**Paleta boja**
+#### 3.1.1. Paleta boja
 
 | Uloga | Boja | Opis |
 |---|---|---|
-| **Primarna pozadina** | #1a1a1a - #2e2e2e | Tamno siva / ugljičasto crna |
+| **Primarna pozadina** | #1a1a1a - #2e2e2e | Tamno siva / ugljen crna |
 | **Naglasna boja** | #8E0606 | Tamnocrvena (krv) |
 | **Tekst-naslov** | #8E0606 | Crvena s obrubom |
 | **Tekst-tijelo** | FFFFFF | bijela |
 | **Dekoracija** | slika - #D4AF37 | prigušeno zlatno |
 | **Interaktivni elementi** | #8E0606 | Crvena s obrubom |
 
-Paleta je konzistentno mračna i prizemljena – nema jarkih neonskih boja ni čistih bijelih površina. Svaki ekran održava isti emocionalni ton: opasnost, misterij, avantura.
+Paleta je konzistentno mračna i prizemljena, tj. nema jarkih neonskih boja ni čistih bijelih površina. Svaki ekran održava isti emocionalni ton: opasnost, misterij, avantura.
 
-**Tipografija**
+#### 3.1.2. Tipografija
 
-Korišten je Small Caps stil (verzalice smanjene na veličinu malih slova) za naslove i oznake, što daje drevni, epigrafski dojam karakterističan za fantasy žanr. Primjeri fontova koji su korišteni ili su ekvivalentni korištenima:
+Korišten je "Small Caps" stil za naslove i oznake, što daje drevni, epigrafski dojam karakterističan za fantasy žanr. Primjeri fontova koji su korišteni ili su ekvivalentni korištenima:
 - Naslovi i sekcije: Almendra SC
 - Tijelo teksta i opcije: Baskervville SC
 - Gumbi (Create, Custom, Save, Play): Baskervville SC
 
 Tipografija je konzistentna kroz sve ekrane i doprinosi uranjanju u fantasy atmosferu.
 
-**Teksture i pozadine**
+#### 3.1.3. Teksture i pozadine
 
 Sve pozadine su plošno crne ili tamne, ali s metalnom / kovanom teksturom (primjer: dijamantni pleh efekt na ekranu za kreiranje lika), ili maglovitim / dimnim efektima (primjer: zmajevi u magli na glavnom ekranu). Teksture se nikada ne koriste na interaktivnim elementima, zadržane su isključivo za dekorativne površine i pozadine.
 
-**Dekorativni elementi i okviri**
+#### 3.1.4. Dekorativni elementi i okviri
 
-Okviri sučelja koriste gotičke ukrasne bordere – spiralne virovite motive u uglovima (osobito vidljivo na ekranu s dvorcem i na proba ekranu). Ovi borderi su Preuzeti s Pinteresta i prilagođeni u Figmi, integrirani kao slojevi iznad pozadinskih slika te konzistentni kroz sve ekrane koji koriste "premium" prikaz.
+Okviri sučelja koriste gotičke ukrasne bordere, spiralne valovite motive u uglovima (osobito vidljivo na početnom ekranu i game setup ekranu). Ovi borderi su preuzeti s Pinteresta i prilagođeni u alatu Figma, integrirani kao slojevi iznad pozadinskih slika te konzistentni kroz sve ekrane.
 
-Borderi vizualno odvajaju sučelje od pukog softvera i daju dojam fizičkog predmeta – knjige, pergamenta ili okvirne ploče.
+Borderi vizualno odvajaju sučelje od pukog softvera i daju dojam fizičkog predmeta, knjige ili ploče.
 
-**Interaktivni elementi**
+#### 3.1.5. Interaktivni elementi
 
-- Radio gumbi za odabir (Race, Class, Background) koriste zlatne kugle kao indikatore – selektirano stanje prikazuje crvenu/narančastu kuglu
+- Radio gumbi za odabir (Race, Class, Background) koriste zlatne kugle kao indikatore, a selektirano stanje prikazuje crvenu kuglu
 - Tekstualni okviri (description polje) su gotovo prozirni s tamno sivim rubom, bez jarkih boja
 - Akcijski gumbi (Create, Custom, Save, Play) imaju crvenu pozadinu s karakternim fontom i debelim obrubom
 
-### Dizajn likova
+### 3.2. Dizajn likova
 
-Likovi u aplikaciji nisu vizualno prikazani kao gotove ilustracije već kao odabiri kroz sučelje za kreiranje lika. Vizualni prostor rezerviran za prikaz lika (desna strana ekrana za kreiranje) namijenjen je prikazu generiranih ili odabranih portreta.
+Likovi u aplikaciji nisu vizualno prikazani kao gotove ilustracije već kao odabiri kroz sučelje za kreiranje lika. Implementirana je i mogućnost samostalnog dodavanja vlastitih likova (kreriranih ili preuzetih). 
 
-**Rasne kategorije (Race)**
+#### 3.2.1. Rasne kategorije**
 
 Dostupne rase odražavaju standardni D&D fantasy kanon i prikazane su kao radio-odabiri: Human, Elf, Dwarf, Halfling, Tiefling, Gnome.
 
