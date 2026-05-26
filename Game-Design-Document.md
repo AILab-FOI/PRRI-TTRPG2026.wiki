@@ -162,7 +162,27 @@ Na ekranu za kreiranje lika, desna strana je rezervirana za tamni pravokutni okv
 - Ili ručno odabranu sliku
 
 ### Dizajn okružja
-TODO
+Okružja u aplikaciji funkcioniraju na dva nivoa:
+1. UI okružje – vizualni stil samog sučelja koji čini "okvir" iskustva
+2. Narativno okružje – pozadinske scene i lokacije prikazane igračima
+
+**Glavni ekran (Main Menu)**
+
+Pozadina glavnog ekrana je fotografski realistična ilustracija fantasy sela s dvorcem, noćnim nebom i vodopadom. Karakteristike:
+- Mračna atmosfera, dominantno tamno plavo-sivo nebo
+- Topla svjetlost iz prozora krčme / seoske kuće
+- Borova šuma, planine, potok – klasičan fantasy krajolik
+- Preuzeto s Pinteresta i obrađeno u Figmi te uz pomoć umjetne inteligencije (kontrast, zasićenost, tamni valovi na rubovima)
+
+Na vrhu ovog okružja prikazuje se crveni scroll banner s opcijama izbornika, dizajniran kao svitako (pergament) s metalnim spiralama. Ovo kombinira fizički predmet unutar vizualne scene.
+
+**Ekran (Game setup)
+
+Pozadina ovog ekrana koristi zmajeve u magli – siva, dimna estetika s dva zmaja prikazana u profilu. Stil je:
+- Namjerno manje detaljan, gotovo kao tintana ilustracija
+- Sivkasti tonovi bez jakih boja – naglasak je na sadržaju (Style, Background, Characters tekst)
+- Gotički border u uglovima unificira s ostatkom sučelja
+
 
 ---
 
