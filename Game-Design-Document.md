@@ -201,7 +201,7 @@ Svi vizualni materijali okružja (pozadine, borderi, zmajevi) nastali su kroz sl
 ## 4. Zvuk i glazba
 Audio komponenta sustava važna je za stvaranje boljeg doživljaja tijekom TTRPG sesija uživo. U aplikaciji je zvuk podijeljen na ugrađene ambijentalne i funkcionalne efekte, dok modularni sustav korisnicima omogućuje da sami prilagode audio okruženje prema potrebama svoje kampanje.
 
-### Zvučni efekti
+### 4.1. Zvučni efekti
 U aplikaciji se koriste dvije vrste zvučnih efekata (SFX): funkcionalni, koji služe kao povratna informacija sučelja, i narativni, koji pojačavaju doživljaj igre. Sustav trenutno sadrži dva ključna ugrađena zvučna efekta:
 - Efekt bacanja kockica - Pritiskom na tipku "Play" aktivira se zvučni efekt "klik_na_gumb_play.mp3". Ovaj zvuk simulira kotrljanje fizičkih kockica po stolu za koji smatramo da pomaže igračima da se užive i pripreme za igranje same igre uživo.
 
@@ -209,7 +209,7 @@ U aplikaciji se koriste dvije vrste zvučnih efekata (SFX): funkcionalni, koji s
 
 Kako bi se omogućila maksimalna prilagodba atmosfere pojedinoj kampanji, aplikacija ne ograničava korisnika samo na ugrađene zvukove. Sustav koristi otovoreni princip modularnosti koji Dungeon Masteru omogućuje uvoz vlastitih audio zapisa (mp3, oog, wav) u određenu mapu unutar aplikacije, bez potrebe za složenim sučeljem za prijenos datoteka. Ti zvukovi se zatim automatski učitavaju unutar sučelja te se mogu reproducirati jednim klikom tijekom sesije.
 
-### Glazba
+### 4.2. Glazba
 Asistent dolazi s dvije unaprijed ugrađene fantasy pozadinske skladbe koje se izmjenjuju i reproduciraju u petlji na početnom zaslonu, stvarajući avanturističku atmosferu inspiriranu D&D svijetom tijekom okupljanja igrača i pripreme za igru.
 
 Kada sesija započne i majstor igre preuzme kontrolu nad pločom, glazba početnog zaslona automatski se zaustavlja kako bi se izbjeglo preklapanje zvukova te ostavio prostor za tišinu, ambijentalne efekte ili vanjske playliste koje grupa preferira.
@@ -220,15 +220,15 @@ Sustav glazbe osmišljen je tako da korisnicima pruži potpunu slobodu prilagodb
 
 ## 5. Tehnički opis
 
-### Stroj igre
+### 5.1. Stroj igre
 **Ren'Py** (verzija 8.x) — open-source stroj igre za vizualne novele temeljen na Pythonu. Ren'Py koristi vlastiti skriptni jezik za scenarije i dijaloge, uz mogućnost Python koda za naprednu logiku, mini-igre i custom sustave. Idealan za vizualne novele, narativne igre i avanture tipa point-and-click.
 
-### Platforme
+### 5.2. Platforme
 - **Windows** (7, 8, 10, 11) — 32-bit i 64-bit
 - **Linux** — Ubuntu 20.04 LTS i noviji, Debian 11 i noviji, te ostale distribucije bazirane na njima
 - Ren'Py automatski generira buildove za sve navedene platforme iz istog izvornog koda
 
-### Sustavski zahtjevi
+### 5.2. Sustavski zahtjevi
 | Komponenta | Windows | Linux (Debian/Ubuntu) |
 |---|---|---|
 | **OS** | Windows 10/11 (64-bit) | Ubuntu 20.04 / Debian 11 ili noviji (64-bit) |
@@ -246,7 +246,7 @@ Sustav glazbe osmišljen je tako da korisnicima pruži potpunu slobodu prilagodb
 
 ## 6. Plan razvoja
 
-### Ključne točke
+### 6.1. Ključne točke
 - Planiranje i istraživanje
 - Usmjerenje dizajna
 - Dizajniranje
@@ -257,10 +257,10 @@ Sustav glazbe osmišljen je tako da korisnicima pruži potpunu slobodu prilagodb
 - Završno testiranje
 - Izrada prezentacije
 
-### Pregled proračuna
+### 6.2. Pregled proračuna
 TODO
 
-### Analiza rizika
+### 6.3. Analiza rizika
 
 | Rizik | Vjerojatnost | Utjecaj | Mjere ublažavanja |
 |------|------------|--------|------------------|
@@ -276,13 +276,14 @@ TODO
 
 ## 7. Marketing i monetizacija
 
-### Marketinška strategija
+### 7.1. Marketinška strategija
 Za potrebe marketinga i promocije D&D DM asistenta izrađen je upečatljiv vizualni identitet koji uključuje moderno korisničko sučelje i promotivne materijale inspirirane fantasy atmosferom igre. Cilj je bio stvoriti prepoznatljiv izgled koji će odmah privući pažnju potencijalnih korisnika.
 
 Promotivni materijali obuhvaćaju fotografije, bannere, ikone i logotipe koji se koriste prilikom dijeljenja projekta na društvenim mrežama i drugim platformama. Uz to, na YouTubeu je objavljen promotivni video koji prikazuje mogućnosti asistenta, način korištenja i primjenu tijekom vođenja D&D kampanja.
 
 Sam asistent osmišljen je tako da kroz svoj vizualni stil i promotivne sadržaje korisnike zainteresira i usmjeri prema itch.io stranici na kojoj ga mogu preuzeti i saznati više o projektu.
-### Strategija monetizacije
+
+### 7.2. Strategija monetizacije
 Aplikacija će biti potpuno besplatna za korištenje kako bi bila dostupna što širem krugu korisnika, posebice zajednici TTRPG igrača i majstora igre. Cilj je potaknuti rast i prihvaćanje sustava bez financijskih prepreka.
 
 Kao oblik podrške daljnjem razvoju, korisnicima će biti omogućeno dobrovoljno doniranje putem platformi kao što su PayPal i kriptovalute. Ovakav pristup omogućuje zajednici da podrži projekt prema vlastitim mogućnostima, bez obveznih troškova korištenja.
@@ -291,11 +292,11 @@ Kao oblik podrške daljnjem razvoju, korisnicima će biti omogućeno dobrovoljno
 
 ## 8. Dodaci
 
-### Reference
+### 8.1. Reference
 TODO
 
-### Izvori i licence
+### 8.2. Izvori i licence
 TODO
 
-### Rječnik
+### 8.3. Rječnik
 TODO
