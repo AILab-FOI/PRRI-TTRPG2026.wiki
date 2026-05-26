@@ -176,7 +176,7 @@ Pozadina glavnog ekrana je fotografski realistična ilustracija fantasy sela s d
 
 Na vrhu ovog okružja prikazuje se crveni scroll banner s opcijama izbornika, dizajniran kao svitako (pergament) s metalnim spiralama. Ovo kombinira fizički predmet unutar vizualne scene.
 
-**Ekran (Game setup)
+**Ekran (Game setup)**
 
 Pozadina ovog ekrana koristi zmajeve u magli – siva, dimna estetika s dva zmaja prikazana u profilu. Stil je:
 - Namjerno manje detaljan, gotovo kao tintana ilustracija
