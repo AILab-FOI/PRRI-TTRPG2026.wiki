@@ -138,11 +138,11 @@ Likovi u aplikaciji nisu vizualno prikazani kao gotove ilustracije već kao odab
 
 #### 3.2.1. Rasne kategorije**
 
-Dostupne rase odražavaju standardni D&D fantasy kanon i prikazane su kao radio-odabiri: Human, Elf, Dwarf, Halfling, Tiefling, Gnome.
+Dostupne rase odražavaju standardni D&D fantasy stil i prikazane su kao odabiri: Human, Elf, Dwarf, Halfling, Tiefling, Gnome.
 
 Svaka rasa implicitno nosi vizualni identitet koji se može prikazati kroz portrete generirane AI-jem ili ručno odabrane slike.
 
-**Klasifikacija klasa (Class)**
+#### 3.2.2. Klasifikacija klasa
 
 | Skupina | Klase | Vizualni karakter |
 |---|---|---|
@@ -153,20 +153,16 @@ Svaka rasa implicitno nosi vizualni identitet koji se može prikazati kroz portr
 
 Grupacija nije samo mehanička, svaka skupina sugerira vizualni stil koji se može koristiti pri generiranju portreta ili scene.
 
-**Pozadina i povijest lika**
+#### 3.2.3. Pozadina i povijest lika
 
-Dostupnih 11 pozadina (Acolyte, Criminal, Folk Hero, Noble, Sage, Soldier, Outlander, Charlatan, Entertainer, Artisan, Hermit) svaka nosi svoju vizualnu narativnu težinu. Uz odabranu pozadinu, prikazan je vizualni prostor za ilustraciju koja dočarava tu pozadinu. Također omogućeno korisniku odnosno GM da odabere te ubaci vlastitu pozadinu po želji.
+Dostupnih 11 osobnosti (Acolyte, Criminal, Folk Hero, Noble, Sage, Soldier, Outlander, Charlatan, Entertainer, Artisan, Hermit) svaka nosi svoju vizualnu narativnu težinu. Također omogućeno korisniku odnosno GM da odabere te ubaci vlastitu osobnost po želji.
 
-Na ekranu za kreiranje lika, desna strana je rezervirana za tamni pravokutni okvir koji prikazuje sliku lika (trenutno prikazano zmaj ili tamnina kao placeholder). U finalnoj verziji, ovaj prostor prikazuje:
-- Portret generiran putem AI-ja na temelju odabrane rase, klase i pozadine
-- Ili ručno odabranu sliku
-
-### Dizajn okružja
+### 3.3. Dizajn okružja
 Okružja u aplikaciji funkcioniraju na dva nivoa:
 1. UI okružje – vizualni stil samog sučelja koji čini "okvir" iskustva
 2. Narativno okružje – pozadinske scene i lokacije prikazane igračima
 
-**Glavni ekran (Main Menu)**
+#### 3.3.1. Glavni ekran (Main Menu)
 
 Pozadina glavnog ekrana je fotografski realistična ilustracija fantasy sela s dvorcem, noćnim nebom i vodopadom. Karakteristike:
 - Mračna atmosfera, dominantno tamno plavo-sivo nebo
@@ -174,27 +170,27 @@ Pozadina glavnog ekrana je fotografski realistična ilustracija fantasy sela s d
 - Borova šuma, planine, potok – klasičan fantasy krajolik
 - Preuzeto s Pinteresta i obrađeno u Figmi te uz pomoć umjetne inteligencije (kontrast, zasićenost, tamni valovi na rubovima)
 
-Na vrhu ovog okružja prikazuje se crveni scroll banner s opcijama izbornika, dizajniran kao svitako (pergament) s metalnim spiralama. Ovo kombinira fizički predmet unutar vizualne scene.
+Na vrhu ovog okružja prikazuje se crveni scroll banner s opcijama izbornika, dizajniran kao svitak s metalnim spiralama. Ovo kombinira fizički predmet unutar vizualne scene.
 
-**Ekran (Game setup)**
+#### 3.3.2. Ekran (Game setup)
 
-Pozadina ovog ekrana koristi zmajeve u magli – siva, dimna estetika s dva zmaja prikazana u profilu. Stil je:
+Pozadina ovog ekrana koristi zmajeve u magli, odnosno sivu dimnu estetiku s dva zmaja prikazana u profilu. Stil je:
 - Namjerno manje detaljan, gotovo kao tintana ilustracija
 - Sivkasti tonovi bez jakih boja – naglasak je na sadržaju (Style, Background, Characters tekst)
-- Gotički border u uglovima unificira s ostatkom sučelja
+- Gotički border u uglovima stapa se s ostatkom sučelja
 
 Ova scena funkcionira kao neutralna platforma na koju se nadograđuje korisnički sadržaj.
 
 Sva okružja prate ista vizualna pravila:
 - Tamna paleta bez jakih osvjetljenja
 - Organska tekstura (magla, dim, kamen, drvo) – ne digitalne, čiste površine
-- Gotički border kao unifikacijski element na svim "full-screen" pogledima
-- Crvena kao jedini naglasni element – gumbi, naslovi, interaktivni textualni elementi
+- Gotički border kao ujednačeni element na svim "full-screen" pogledima
+- Crvena kao jedini naglasni element – gumbi, naslovi, interaktivni tekstualni elementi
 
-**Alati i proces**
+#### 3.3.3. Alati i proces
 
 Svi vizualni materijali okružja (pozadine, borderi, zmajevi) nastali su kroz sljedeći proces:
-1. Pretraga i prikupljanje referenci – Pinterest kao izvор inspiracije i assetova
+1. Pretraga i prikupljanje referenci – Pinterest kao izvоr inspiracije i assetova
 2. Obrada u Figmi – prilagodba kontrasta, zasićenosti, boja i kompozicije
 3. AI generiranje – određene scene generirane su AI alatima za vizualne koncepte koji nisu pronađeni kao gotovi assetovi
 4. Kompozicija u Figmi – spajanje slojeva pozadine, bordera i UI elemenata u finalni dizajn
