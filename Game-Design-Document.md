@@ -26,7 +26,44 @@ Cjelokupni sustav dizajniran je u fantasy stilu te je kompatibilan s operacijski
 
 
 ### Jedinstvenost
-TODO
+
+Za razliku od postojećih digitalnih TTRPG alata koji su
+prvenstveno usmjereni na online igranje i složeno upravljanje mehanikama, ovaj sustav fokusiran je na
+podršku tradicionalnoj igri uživo za stolom, pri čemu majstor igre zadržava punu kreativnu kontrolu,
+a tehnologija služi isključivo kao pomoćni alat.
+
+Ključne značajke koje sustav čine jedinstvenim:
+
+- **Integracija s LLM-om u stvarnom vremenu** — za razliku od konkurentskih alata koji nude unaprijed
+  pripremljene tablice i generatore, sustav koristi veliki jezični model za dinamičko generiranje imena,
+  opisa, dijaloga i nasumičnih događaja prilagođenih trenutnoj situaciji u igri.
+
+- **AI generiranje vizualnog sadržaja** — majstor igre može u nekoliko koraka generirati slike likova i
+  pozadinskih scena direktno unutar aplikacije, bez potrebe za vanjskim alatima ili ručnog pretraživanja
+  assetova.
+
+- **Jednostavnost i fokus na vođenje sesije** — sučelje je dizajnirano tako da majstor igre može svim
+  ključnim funkcijama (vizualizacija, zvuk, generiranje sadržaja) pristupiti s minimalnim brojem koraka,
+  bez potrebe za detaljnim prethodnim postavljanjem kampanje.
+
+- **Kombinacija audio-vizualne atmosfere** — istovremena kontrola prikaza scena i zvučne kulise s jednog
+  mjesta, čime se postiže imerzivno iskustvo bez potrebe za vanjskim alatima (kao što su zasebni music
+  playeri ili prezentacijski programi).
+
+- **Integrirani bacač kockica** — bacač kockica dostupan je direktno unutar aplikacije, čime se
+  eliminira potreba za fizičkim kockicama ili zasebnim online alatima te se cijeli tok sesije zadržava
+  na jednom mjestu.
+
+- **Podrška za više zaslona** — odvojeni prikaz za majstora igre (s privatnim informacijama i
+  kontrolama) i za igrače (s javnom scenom), što omogućuje prirodno korištenje za stolom uz dodatni
+  TV ili monitor.
+
+- **Fantasy estetika ugrađena u sučelje** — vizualni stil aplikacije sam po sebi pridonosi atmosferi
+  igre, za razliku od generičkih produktivnih alata.
+
+- **Sloboda od pravilnika i sustava igre (system-agnostic)** — sustav nije vezan uz konkretan RPG
+  sustav (D&D, Pathfinder, itd.), već služi kao univerzalni alat primjenjiv na bilo koji TTRPG.
+
 
 ---
 
