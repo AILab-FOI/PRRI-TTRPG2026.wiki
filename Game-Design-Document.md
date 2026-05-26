@@ -136,6 +136,8 @@ TODO
 | **Internet** | Potreban za AI funkcionalnosti (OpenAI API) | Potreban za AI funkcionalnosti (OpenAI API) |
 | **Dodatno** | OpenAI API ključ | OpenAI API ključ; `libgl1`, `libopenal1`, `python3-tk` paketi |
 
+---
+
 ## 6. Plan razvoja
 
 ### Ključne točke
