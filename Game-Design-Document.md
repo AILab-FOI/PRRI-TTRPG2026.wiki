@@ -183,6 +183,22 @@ Pozadina ovog ekrana koristi zmajeve u magli – siva, dimna estetika s dva zmaj
 - Sivkasti tonovi bez jakih boja – naglasak je na sadržaju (Style, Background, Characters tekst)
 - Gotički border u uglovima unificira s ostatkom sučelja
 
+Ova scena funkcionira kao neutralna platforma na koju se nadograđuje korisnički sadržaj.
+
+Sva okružja prate ista vizualna pravila:
+- Tamna paleta bez jakih osvjetljenja
+- Organska tekstura (magla, dim, kamen, drvo) – ne digitalne, čiste površine
+- Gotički border kao unifikacijski element na svim "full-screen" pogledima
+- Crvena kao jedini naglasni element – gumbi, naslovi, interaktivni textualni elementi
+
+**Alati i proces**
+
+Svi vizualni materijali okružja (pozadine, borderi, zmajevi) nastali su kroz sljedeći proces:
+1. Pretraga i prikupljanje referenci – Pinterest kao izvор inspiracije i assetova
+2. Obrada u Figmi – prilagodba kontrasta, zasićenosti, boja i kompozicije
+3. AI generiranje – određene scene generirane su AI alatima za vizualne koncepte koji nisu pronađeni kao gotovi assetovi
+4. Kompozicija u Figmi – spajanje slojeva pozadine, bordera i UI elemenata u finalni dizajn
+
 
 ---
 
