@@ -107,6 +107,9 @@ Audio komponenta sustava važna je za stvaranje boljeg doživljaja tijekom TTRPG
 
 ### Zvučni efekti
 U aplikaciji se koriste dvije vrste zvučnih efekata (SFX): funkcionalni, koji služe kao povratna informacija sučelja, i narativni, koji pojačavaju doživljaj igre. Sustav trenutno sadrži dva ključna ugrađena zvučna efekta:
+- Efekt bacanja kockica - Pritiskom na tipku "Play" aktivira se zvučni efekt "klik_na_gumb_play.mp3". Ovaj zvuk simulira kotrljanje fizičkih kockica po stolu za koji smatramo da pomaže igračima da se užive i pripreme za igranje same igre uživo.
+
+- Efekt interakcije sa sučeljem - Aktivira se prilikom klika na bilo koji gumb izuzev gumba "Play". Ovaj zvučni efekt pruža jasnu audio povratnu informaciju Dungeon Masteru da je akcija koju je napravio uspješno izvršena. 
 
 
 ### Glazba
