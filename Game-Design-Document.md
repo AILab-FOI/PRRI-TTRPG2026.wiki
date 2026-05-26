@@ -15,7 +15,7 @@
 
 ## 1. Sažetak
 
-### Koncept aplikacije
+### 1.1. Koncept aplikacije
 Asistent predstavlja sustav podrške za vođenje TTRPG (tabletop role-playing game) igara, namijenjen prvenstveno majstoru igre (Game Masteru). Cilj sustava je olakšati upravljanje igrom kroz integrirano grafičko sučelje koje omogućuje prikaz i kontrolu svih ključnih elemenata igre u stvarnom vremenu.
 
 Sustav omogućuje vizualizaciju scena i prikaz likova (igrača, NPC-ova i protivnika) na jednom ili više zaslona, čime se poboljšava preglednost i imerzija tijekom igranja. Uz to, majstor igre može upravljati zvučnim efektima i pozadinskom glazbom kako bi dodatno obogatio atmosferu fantasy svijeta.
@@ -25,7 +25,7 @@ Posebna značajka sustava je integracija s velikim jezičnim modelom (LLM), koji
 Cjelokupni sustav dizajniran je u fantasy stilu te je kompatibilan s operacijskim sustavima poput Debiana, Ubuntua i Windowsa.
 
 
-### Jedinstvenost
+### 1.2. Jedinstvenost
 
 Za razliku od postojećih digitalnih TTRPG alata koji su
 prvenstveno usmjereni na online igranje i složeno upravljanje mehanikama, ovaj sustav fokusiran je na
@@ -81,10 +81,10 @@ Sustav je prilagođen kako početnicima koji tek ulaze u svijet TTRPG-a i trebaj
 
 ## 2. Korištenje
 
-### Osnovne mehanike aplikacije
+### 2.1. Osnovne mehanike aplikacije
 TODO
 
-### Sučelje i korisničko iskustvo
+### 2.2. Sučelje i korisničko iskustvo
 TODO
 
 ---
