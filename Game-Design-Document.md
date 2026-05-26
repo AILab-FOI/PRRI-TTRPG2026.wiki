@@ -61,7 +61,7 @@ Ključne značajke koje sustav čine jedinstvenim:
 - **Fantasy estetika ugrađena u sučelje** — vizualni stil aplikacije sam po sebi pridonosi atmosferi
   igre, za razliku od generičkih produktivnih alata.
 
-- **Sloboda od pravilnika i sustava igre (system-agnostic)** — sustav nije vezan uz konkretan RPG
+- **Sloboda od pravilnika i sustava igre** — sustav nije vezan uz konkretan RPG
   sustav (D&D, Pathfinder, itd.), već služi kao univerzalni alat primjenjiv na bilo koji TTRPG.
 
 
