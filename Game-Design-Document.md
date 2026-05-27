@@ -1,6 +1,6 @@
 # TTRPG Game Assistant
 
-**Datum izrade:** 23.03.2026.-27.05.2026.
+**Datum izrade:** 23.03.2026. - 27.05.2026.
 
 ## Članovi
 - Toni Babić
