@@ -359,10 +359,35 @@ Kao oblik podrške daljnjem razvoju, korisnicima će biti omogućeno dobrovoljno
 ## 8. Dodaci
 
 ### 8.1. Reference
-TODO
+- Ren'Py Documentation - https://www.renpy.org/doc/html/
+- OpenAI API Reference - https://platform.openai.com/docs
+- Pygame Documentation - https://www.pygame.org/docs/
 
 ### 8.2. Izvori i licence
-TODO
+| Komponenta | Licenca |
+|---|---|
+| Ren'Py 8.x | MIT |
+| Python 3.10+ | PSF |
+| Pygame | LGPL |
+| Pillow | HPND |
+| Fontovi (Almendra SC, Baskervville SC) | SIL Open Font License (OFL) |
+
+Vizualni i zvučni assetovi preuzeti su iz royalty-free izvora ili generirani putem AI alata.
 
 ### 8.3. Rječnik
-TODO
+| Pojam | Definicija |
+|---|---|
+| **TTRPG** | Tabletop Role-Playing Game - stolna igra uloga koja se igra uživo za stolom uz pomoć kockica, papira i mašte |
+| **Game Master** | Voditelj igre koji upravlja svijetom, NPC-ima i pravilima |
+| **Dungeon Master** | Specifičan naziv za GM-a u D&D sustavu |
+| **NPC** | Non-Player Character - lik kojim upravlja GM, a ne igrač |
+| **D&D** | Dungeons & Dragons - najpoznatiji TTRPG sustav |
+| **LLM** | Large Language Model - veliki jezični model (npr. GPT) |
+| **API** | Application Programming Interface - sučelje za komunikaciju između aplikacija |
+| **SDK** | Software Development Kit - skup alata za razvoj softvera |
+| **Asset** | Resurs (slika, zvuk, font) korišten u aplikaciji |
+| **Campaign** | Dugotrajna TTRPG priča sastavljena od više sesija |
+| **Session** | Pojedinačni susret igrača koji traje nekoliko sati |
+| **Race (rasa)** | Vrsta lika u TTRPG-u (Human, Elf, Dwarf...) |
+| **Class (klasa)** | Profesija ili uloga lika (Wizard, Rogue, Paladin...) |
+| **Background** | Pozadina lika koja definira njegovu povijest i vještine |
