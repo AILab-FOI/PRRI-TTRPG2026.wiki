@@ -82,10 +82,76 @@ Sustav je prilagođen kako početnicima koji tek ulaze u svijet TTRPG-a i trebaj
 ## 2. Korištenje
 
 ### 2.1. Osnovne mehanike aplikacije
-TODO
+
+Aplikacija podržava Game Mastera u vođenju TTRPG sesije kroz pet osnovnih mehaničkih sustava.
+
+#### Upravljanje scenom
+
+GM odabire aktivnu lokaciju iz popisa dostupnih pozadina. Promjena scene se prilikom spremanja reflektira na prikazu za igrače.
+
+#### Upravljanje likovima i NPC-ima
+
+Likovi i NPC-i aktiviraju se ili deaktiviraju jednim klikom. Aktivni likovi automatski se raspoređuju na lijevu, desnu ili središnju poziciju prikaza s animacijom ulaska.
+
+#### Upravljanje zvukom
+
+Glazba u pozadini odabire se iz popisa i reproducira se kontinuirano, mijenjajući se samo pri eksplicitnoj promjeni. Zvučni efekti odabiru se unaprijed i reproduciraju se po potrebi tijekom sesije.
+
+#### AI asistent
+
+GM može postavljati pitanja AI asistentu koji odgovara u kontekstu odabranog stila igre. Razgovor se čuva između sesija i može se pregledavati ili brisati.
+
+#### Generiranje resursa
+
+GM može generirati nove likove, NPC-e i pozadine unosom tekstualnog opisa. Generirani resursi automatski postaju dostupni u aplikaciji bez ponovnog pokretanja.
+
+#### Bacač kocki
+
+Podržava sve standardne TTRPG kocke (d4 – d100). Prikazuje trenutni rezultat i kratku povijest bacanja.
+
+#### Stilovi igre
+
+Odabrani stil igre utječe na ton i kontekst odgovora AI asistenta:
+
+| Stil | Opis |
+|---|---|
+| High Fantasy | Drevna magija, junaci i epske potrage |
+| Dark Fantasy | Mračni, moralno dvosmisleni svijet |
+| Magitech | Spoj magije i tehnologije |
+| Sword & Sorcery | Avantura i moćni čarobnjaci |
+
+---
 
 ### 2.2. Sučelje i korisničko iskustvo
-TODO
+
+#### Dvoekranski model
+
+Aplikacija je osmišljena za rad na dva ekrana. GM koristi upravljačko sučelje, a igrači gledaju zasebni vizualni prikaz namijenjen projekciji ili drugom monitoru. Igrači nemaju interakcije s aplikacijom - prikaz je pasivan i kontrolira ga isključivo GM.
+
+#### Upravljačko sučelje
+
+Sučelje je organizirano u zone: gornji dio u kojem se odabiru sve glavne značajke vezane uz sesija, a u donjem dijelu nalaze se akcijski gumbovi.
+
+Pozadine i glazba odabiru se pomoću navigacije strelicama lijevo/desno. Likovi i NPC-i odabiru se klikom na stavku u popisu.
+
+#### Akcijski gumbovi
+
+- **SAVE THIS SETUP** — sprema trenutne postavke i ažurira prikaz za igrače
+- **PLAY** — otvara vizualni prikaz za igrače
+- **ASK DM ASSISTANT** — otvara prozor AI asistenta
+- **DICE ROLLER** — otvara bacač kocki
+
+#### Dijaloški prozori
+
+Svaki pomoćni alat (AI asistent, kreiranje likova, bacač kocki) otvara se u zasebnom plutajućem prozoru i može biti otvoren paralelno s glavnim sučeljem.
+
+#### Vizualni prikaz za igrače
+
+Prikazuje odabranu pozadinu, aktivne likove i reproducira zvuk. Ne sadrži nikakve upravljačke elemente - namijenjen je isključivo atmosferi i vizualnoj potpori sesije.
+
+#### Vizualni identitet
+
+Sučelje koristi fantasy vizualni jezik: prilagođeni fontovi, tamna paleta boja s naglasnim tonovima i AI-generirane ilustracije.
 
 ---
 
