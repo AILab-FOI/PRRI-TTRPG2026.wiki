@@ -323,10 +323,7 @@ Sustav glazbe osmišljen je tako da korisnicima pruži potpunu slobodu prilagodb
 - Završno testiranje
 - Izrada prezentacije
 
-### 6.2. Pregled proračuna
-TODO
-
-### 6.3. Analiza rizika
+### 6.2. Analiza rizika
 
 | Rizik | Vjerojatnost | Utjecaj | Mjere ublažavanja |
 |------|------------|--------|------------------|
